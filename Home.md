@@ -7,4 +7,5 @@ includeLinks: true # Make headings clickable
 debugInConsole: false # Print debug info in Obsidian console
 ```
 
+# Header Test
 Welcome to the Anomaly-Aces-Table-Plugin wiki!
