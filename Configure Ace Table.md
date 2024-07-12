@@ -34,7 +34,8 @@ replaces the existing table data with the submitted data
 
 ### Example
 This example assumes that your Scene Tree looks like this
-![](DemoSceneTree.png)
+
+[[/images/DemoSceneTree.png]]
 
 ```gdscript
 
