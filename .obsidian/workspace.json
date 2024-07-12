@@ -38,7 +38,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "B - Ace Table Manager.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -82,7 +82,7 @@
                 "state": {
                   "type": "localgraph",
                   "state": {
-                    "file": "B - Ace Table Manager.md",
+                    "file": "Home.md",
                     "options": {
                       "collapse-filter": true,
                       "search": "",
@@ -180,7 +180,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "B - Ace Table Manager.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -197,7 +197,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "B - Ace Table Manager.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -220,7 +220,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "B - Ace Table Manager.md"
+                "file": "Home.md"
               }
             }
           }
@@ -243,8 +243,8 @@
   },
   "active": "9861ef94881faf44",
   "lastOpenFiles": [
-    "A - Add Ace Table to your project.md",
-    "B - Ace Table Manager.md",
+    "Add Ace Table to your project.md",
+    "Ace Table Manager.md",
     "Home.md",
     "images/AceTablePlugin.gif",
     "images/AceTableGif.mp4",
