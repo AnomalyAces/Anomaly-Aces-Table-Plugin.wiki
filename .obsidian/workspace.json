@@ -4,42 +4,117 @@
     "type": "split",
     "children": [
       {
-        "id": "19459bbb93d5760e",
+        "id": "9e7620b571f77047",
         "type": "tabs",
-        "dimension": 66.11675126903553,
+        "dimension": 64.21319796954315,
         "children": [
           {
-            "id": "ec5c18f35626492c",
+            "id": "bfaefb7d6f8a1767",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Ace Table User Guide.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "969c51ad854e8f8f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Ace Table User Guide.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "9861ef94881faf44",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Configure Ace Table.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
-        ]
+        ],
+        "currentTab": 2
       },
       {
-        "id": "af5a8725176afb84",
-        "type": "tabs",
-        "dimension": 33.88324873096447,
+        "id": "92898c6038b325fa",
+        "type": "split",
+        "dimension": 35.786802030456855,
         "children": [
           {
-            "id": "1ccc754ac96749da",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Home.md",
-                "mode": "source",
-                "source": false
+            "id": "60571caa3f1b68fe",
+            "type": "tabs",
+            "dimension": 69.86434108527132,
+            "children": [
+              {
+                "id": "de1e6cf43c491c35",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Configure Ace Table.md",
+                    "mode": "preview",
+                    "source": false
+                  }
+                }
               }
-            }
+            ]
+          },
+          {
+            "id": "20c2560d940ce2fb",
+            "type": "tabs",
+            "dimension": 30.13565891472868,
+            "children": [
+              {
+                "id": "ad40d3186c2ef7c4",
+                "type": "leaf",
+                "state": {
+                  "type": "localgraph",
+                  "state": {
+                    "file": "Configure Ace Table.md",
+                    "options": {
+                      "collapse-filter": true,
+                      "search": "",
+                      "localJumps": 1,
+                      "localBacklinks": true,
+                      "localForelinks": true,
+                      "localInterlinks": false,
+                      "showTags": false,
+                      "showAttachments": false,
+                      "hideUnresolved": false,
+                      "collapse-color-groups": true,
+                      "colorGroups": [],
+                      "collapse-display": true,
+                      "showArrow": false,
+                      "textFadeMultiplier": 0,
+                      "nodeSizeMultiplier": 1,
+                      "lineSizeMultiplier": 1,
+                      "collapse-forces": true,
+                      "centerStrength": 0.518713248970312,
+                      "repelStrength": 10,
+                      "linkStrength": 1,
+                      "linkDistance": 250,
+                      "scale": 0.7132754626224422,
+                      "close": true
+                    }
+                  }
+                }
+              }
+            ]
           }
-        ]
+        ],
+        "direction": "horizontal"
       }
     ],
     "direction": "vertical"
@@ -105,7 +180,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "Configure Ace Table.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -122,7 +197,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "Configure Ace Table.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -145,7 +220,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "Configure Ace Table.md"
               }
             }
           }
@@ -166,6 +241,13 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "1ccc754ac96749da",
-  "lastOpenFiles": []
+  "active": "9861ef94881faf44",
+  "lastOpenFiles": [
+    "images/DemoSceneTree.png",
+    "images",
+    "New folder",
+    "Ace Table User Guide.md",
+    "Configure Ace Table.md",
+    "Add Ace Table to your project.md"
+  ]
 }
