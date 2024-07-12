@@ -1,7 +1,7 @@
 
 Below explains the components needed to configure the Ace Table Plugin
  
-- [[#Ace Table Manager]]
+- [Ace Table Manager](#Ace%20Table%20Manager)
 - Constants
 - Column Definitions
 - Data
@@ -24,7 +24,7 @@ Creates the Table object, adds it to the scene and returns a reference to the ta
 ### setTableData
 replaces the existing table data with the submitted data
 #### Inputs
-- **table** - the table node that was returned from the [[#createTable]] function
+- **table** - the table node that was returned from the [createTable](#createTable) function
 - **data**(see Data) - an array of Dictionaries that contain the row data for the table. The keys of the objects are the columnIds that were defined in the column definitions
 
 ```gdscript
@@ -34,7 +34,7 @@ replaces the existing table data with the submitted data
 
 ### Example
 This example assumes that your Scene Tree looks like this
-![[DemoSceneTree.png]]
+![](DemoSceneTree.png)
 
 ```gdscript
 
