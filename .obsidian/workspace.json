@@ -6,7 +6,7 @@
       {
         "id": "9e7620b571f77047",
         "type": "tabs",
-        "dimension": 64.21319796954315,
+        "dimension": 45.74873096446701,
         "children": [
           {
             "id": "bfaefb7d6f8a1767",
@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ace Table User Guide.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -26,7 +26,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ace Table User Guide.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -38,7 +38,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Configure Ace Table.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -50,7 +50,7 @@
       {
         "id": "92898c6038b325fa",
         "type": "split",
-        "dimension": 35.786802030456855,
+        "dimension": 54.25126903553299,
         "children": [
           {
             "id": "60571caa3f1b68fe",
@@ -63,7 +63,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "Configure Ace Table.md",
+                    "file": "Home.md",
                     "mode": "preview",
                     "source": false
                   }
@@ -82,7 +82,7 @@
                 "state": {
                   "type": "localgraph",
                   "state": {
-                    "file": "Configure Ace Table.md",
+                    "file": "Home.md",
                     "options": {
                       "collapse-filter": true,
                       "search": "",
@@ -105,7 +105,7 @@
                       "repelStrength": 10,
                       "linkStrength": 1,
                       "linkDistance": 250,
-                      "scale": 0.7132754626224422,
+                      "scale": 0.7132754626224425,
                       "close": true
                     }
                   }
@@ -180,7 +180,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Configure Ace Table.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -197,7 +197,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Configure Ace Table.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -220,7 +220,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Configure Ace Table.md"
+                "file": "Home.md"
               }
             }
           }
@@ -243,9 +243,9 @@
   },
   "active": "de1e6cf43c491c35",
   "lastOpenFiles": [
+    "Ace Table Manager.md",
+    "Home.md",
     "images/DemoSceneTree.png",
-    "Configure Ace Table.md",
-    "Ace Table User Guide.md",
     "Add Ace Table to your project.md",
     "images",
     "New folder"
