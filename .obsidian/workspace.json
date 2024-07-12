@@ -38,7 +38,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1. Add Ace Table to your project.md",
+                "file": "B - Ace Table Manager.md",
                 "mode": "source",
                 "source": false
               }
@@ -82,7 +82,7 @@
                 "state": {
                   "type": "localgraph",
                   "state": {
-                    "file": "1. Add Ace Table to your project.md",
+                    "file": "B - Ace Table Manager.md",
                     "options": {
                       "collapse-filter": true,
                       "search": "",
@@ -180,7 +180,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "1. Add Ace Table to your project.md",
+                "file": "B - Ace Table Manager.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -197,7 +197,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "1. Add Ace Table to your project.md",
+                "file": "B - Ace Table Manager.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -220,7 +220,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1. Add Ace Table to your project.md"
+                "file": "B - Ace Table Manager.md"
               }
             }
           }
@@ -243,12 +243,12 @@
   },
   "active": "9861ef94881faf44",
   "lastOpenFiles": [
-    "2. Ace Table Manager.md",
+    "A - Add Ace Table to your project.md",
+    "B - Ace Table Manager.md",
     "Home.md",
     "images/AceTablePlugin.gif",
     "images/AceTableGif.mp4",
     "images/2024-07-12 16-49-24.mp4",
-    "1. Add Ace Table to your project.md",
     "images/DemoSceneTree.png",
     "images",
     "New folder"
