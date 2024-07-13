@@ -31,7 +31,7 @@ var colDefs = {
 ```
 
 ## columnId
-<mark style="background-color:darkred">Mandatory</mark>
+<mark style="background-color: lightblue">Mandatory</mark>
 
 Type: [String](https://docs.godotengine.org/en/stable/classes/class_string.html#string)
 Unique identifier for the column
