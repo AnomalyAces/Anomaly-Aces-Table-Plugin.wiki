@@ -40,7 +40,7 @@ Type: [String](https://docs.godotengine.org/en/stable/classes/class_string.html#
 Display name for the column 
 ## columnType
 ==Mandatory==
-Type: [[Constants|AceTableConstants.ColumnType]]
+Type: [AceTableConstants.ColumnType](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Constants#columntype)
 Defines type of column. 
 - **LABEL** - renders as a [Label](https://docs.godotengine.org/en/stable/classes/class_label.html#label) Node
 - **BUTTON** - renders as a [Base Button](https://docs.godotengine.org/en/stable/classes/class_basebutton.html#basebutton) Node
@@ -69,13 +69,13 @@ Path to the image to render in the column
 ## columnCallable
 Type: [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html#callable)
 *Default: null*
-Callable that will be called when the button in the table is pressed. If the [columnType](#columnType) is equal to [[Constants|AceTableConstants.ColumnType.BUTTON]] and this field is null, it will result in an error in the plugin
+Callable that will be called when the button in the table is pressed. If the [columnType](#columnType) is equal to [AceTableConstants.ColumnType.BUTTON](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Constants#columntype) and this field is null, it will result in an error in the plugin
 ## columnAlign
-Type: [[Constants|AceTableConstants.Align]]
-*Default: [[Constants|AceTableConstants.Align.CENTER]]
+Type: [AceTableConstants.Align](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Constants#align)
+*Default: [AceTableConstants.Align.CENTER](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Constants#align)
 Sets the alignment of the items in the column 
 ## columnNode
 Type: Control
 Supported Sub Types: [Label](https://docs.godotengine.org/en/stable/classes/class_label.html#label), [Base Button](https://docs.godotengine.org/en/stable/classes/class_basebutton.html#basebutton), [TextureRect](https://docs.godotengine.org/en/stable/classes/class_texturerect.html#texturerect)
-*Default: Creates a default Node of one of the given subtypes above based on [[Constants|AceTableConstants.ColumnType]]*
+*Default: Creates a default Node of one of the given subtypes above based on [AceTableConstants.ColumnType](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Constants#columntype)*
 When provided, the table uses this node instead of the default node the plugin provides. The plugin will update the name and text(if applicable) of the custom node but it will **not** set any other fields as it will use the settings provided by the given node
