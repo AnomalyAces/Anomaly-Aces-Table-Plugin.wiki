@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Column-Definitions.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
@@ -39,7 +39,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "Column-Definitions.md",
+                    "file": "_Sidebar.md",
                     "mode": "preview",
                     "source": false
                   }
@@ -59,7 +59,7 @@
                 "state": {
                   "type": "localgraph",
                   "state": {
-                    "file": "Column-Definitions.md",
+                    "file": "_Sidebar.md",
                     "options": {
                       "collapse-filter": true,
                       "search": "",
@@ -157,7 +157,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Column-Definitions.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -174,7 +174,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Column-Definitions.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -197,7 +197,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Column-Definitions.md"
+                "file": "_Sidebar.md"
               }
             }
           }
@@ -220,12 +220,13 @@
   },
   "active": "9f3e1def8f9a7f09",
   "lastOpenFiles": [
-    "Home.md",
     "Ace Table Manager.md",
+    "_Sidebar.md",
+    "Home.md",
+    "Column-Definitions.md",
     "Data.md",
     "Constants.md",
     "Add Ace Table to your project.md",
-    "Column-Definitions.md",
     "Column Definitions.md",
     "AceTableConstants.ColumnType.md",
     "images/DemoSceneTree.png",
