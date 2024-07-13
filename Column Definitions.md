@@ -31,11 +31,23 @@ var colDefs = {
 ```
 
 ## columnId
+==Mandatory==
+Unique identifier for the column
 ## columnName
+==Mandatory==
+Display name for the column 
 ## columnType
+==Mandatory==
+Defines type of column. 
+- **Label** - renders as a Label Node
+- **Button** - renders as a Base Button Node
+- **TextureRect** - renders a TextureRect Node
 
 ## columnSort
+*Default: false*
+Boolean that determines whether the column can be sorted
 ## columnSortButtons
+If provided 
 ## columnImage
 
 ## columnCallable
