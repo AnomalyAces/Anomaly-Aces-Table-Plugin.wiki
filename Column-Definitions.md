@@ -31,17 +31,17 @@ var colDefs = {
 ```
 
 ## columnId
-<mark style="background-color: lightblue">Mandatory</mark>
+<mark>Mandatory</mark>
 
 Type: [String](https://docs.godotengine.org/en/stable/classes/class_string.html#string)
 Unique identifier for the column
 ## columnName
-<mark style="background-color:darkred">Mandatory</mark>
+<mark>Mandatory</mark>
 
 Type: [String](https://docs.godotengine.org/en/stable/classes/class_string.html#string)
 Display name for the column 
 ## columnType
-<mark style="background-color:darkred">Mandatory</mark>
+<mark>Mandatory</mark>
 
 Type: [AceTableConstants.ColumnType](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Constants#columntype)
 Defines type of column. 
