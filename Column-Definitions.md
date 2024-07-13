@@ -40,7 +40,7 @@ Type: [String](https://docs.godotengine.org/en/stable/classes/class_string.html#
 Display name for the column 
 ## columnType
 ==Mandatory==
-Type: [[Constants#ColumnType|AceTableConstants.ColumnType]]
+Type: [[Constants|AceTableConstants.ColumnType]]
 Defines type of column. 
 - **LABEL** - renders as a [Label](https://docs.godotengine.org/en/stable/classes/class_label.html#label) Node
 - **BUTTON** - renders as a [Base Button](https://docs.godotengine.org/en/stable/classes/class_basebutton.html#basebutton) Node
