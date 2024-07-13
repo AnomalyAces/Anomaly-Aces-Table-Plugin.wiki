@@ -6,63 +6,27 @@
       {
         "id": "9e7620b571f77047",
         "type": "tabs",
-        "dimension": 53.32817337461301,
+        "dimension": 45.74873096446701,
         "children": [
           {
-            "id": "bfaefb7d6f8a1767",
+            "id": "9f3e1def8f9a7f09",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Data.md",
                 "mode": "source",
                 "source": false
               }
-            }
-          },
-          {
-            "id": "969c51ad854e8f8f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Home.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "9861ef94881faf44",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Home.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "0e95984757ad84f5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Column Definitions.md",
-                "mode": "source",
-                "source": false
-              }
-            }
+            },
+            "group": "8720d8eb7ed451d7"
           }
-        ],
-        "currentTab": 3
+        ]
       },
       {
         "id": "92898c6038b325fa",
         "type": "split",
-        "dimension": 46.671826625387,
+        "dimension": 54.25126903553299,
         "children": [
           {
             "id": "60571caa3f1b68fe",
@@ -75,11 +39,12 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "Column Definitions.md",
+                    "file": "Data.md",
                     "mode": "preview",
                     "source": false
                   }
-                }
+                },
+                "group": "8720d8eb7ed451d7"
               }
             ]
           },
@@ -94,7 +59,7 @@
                 "state": {
                   "type": "localgraph",
                   "state": {
-                    "file": "Column Definitions.md",
+                    "file": "Data.md",
                     "options": {
                       "collapse-filter": true,
                       "search": "",
@@ -176,7 +141,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 300
   },
   "right": {
     "id": "6fb932dc4401ff10",
@@ -192,7 +157,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Column Definitions.md",
+                "file": "Data.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -209,7 +174,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Column Definitions.md",
+                "file": "Data.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -232,7 +197,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Column Definitions.md"
+                "file": "Data.md"
               }
             }
           }
@@ -253,13 +218,16 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "de1e6cf43c491c35",
+  "active": "9f3e1def8f9a7f09",
   "lastOpenFiles": [
     "Home.md",
-    "Ace Table Manager.md",
-    "images/DemoSceneTree.png",
+    "Constants.md",
+    "Data.md",
     "Column Definitions.md",
+    "Ace Table Manager.md",
     "Add Ace Table to your project.md",
+    "AceTableConstants.ColumnType.md",
+    "images/DemoSceneTree.png",
     "images/AceTablePlugin.gif",
     "images/AceTableGif.mp4",
     "images/2024-07-12 16-49-24.mp4",
