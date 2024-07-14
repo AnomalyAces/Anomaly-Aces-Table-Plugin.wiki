@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Theme.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -39,7 +39,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "Theme.md",
+                    "file": "Home.md",
                     "mode": "preview",
                     "source": false
                   }
@@ -59,7 +59,7 @@
                 "state": {
                   "type": "localgraph",
                   "state": {
-                    "file": "Theme.md",
+                    "file": "Home.md",
                     "options": {
                       "collapse-filter": true,
                       "search": "",
@@ -157,7 +157,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Theme.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -174,7 +174,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Theme.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -197,7 +197,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Theme.md"
+                "file": "Home.md"
               }
             }
           }
@@ -218,15 +218,15 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "9f3e1def8f9a7f09",
+  "active": "de1e6cf43c491c35",
   "lastOpenFiles": [
+    "Theme.md",
     "images/AceTableProperties.png",
     "Home.md",
     "Data.md",
     "Column Definitions.md",
     "Add Ace Table to your project.md",
     "Ace Table Manager.md",
-    "Theme.md",
     "images/AceTableExampleMarked.png",
     "Constants.md",
     "_Sidebar.md",

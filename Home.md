@@ -8,3 +8,4 @@ Thank you for your interest in the Ace Table Plugin. This plugin is designed to 
 3. [[Column Definitions]]
 4. [[Constants]]
 5. [[Data]]
+6. [Theme](Theme.md)
