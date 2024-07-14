@@ -15,7 +15,7 @@ var colDefs = {
 		"columnSort": true,
 		"columnType": AceTableConstants.ColumnType.BUTTON,
 		"columnImage": "res://icon.svg",
-		"columnFunc": button_pressed.bind("Test"),
+		"columnCallable": button_pressed.bind("Test"),
 		"columnAlign": AceTableConstants.Align.CENTER
 		
 	},
