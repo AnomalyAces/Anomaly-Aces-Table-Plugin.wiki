@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ace Table Manager.md",
+                "file": "Theme.md",
                 "mode": "source",
                 "source": false
               }
@@ -39,7 +39,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "Ace Table Manager.md",
+                    "file": "Theme.md",
                     "mode": "preview",
                     "source": false
                   }
@@ -59,7 +59,7 @@
                 "state": {
                   "type": "localgraph",
                   "state": {
-                    "file": "Ace Table Manager.md",
+                    "file": "Theme.md",
                     "options": {
                       "collapse-filter": true,
                       "search": "",
@@ -157,7 +157,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Ace Table Manager.md",
+                "file": "Theme.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -174,7 +174,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Ace Table Manager.md",
+                "file": "Theme.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -197,7 +197,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Ace Table Manager.md"
+                "file": "Theme.md"
               }
             }
           }
@@ -220,13 +220,15 @@
   },
   "active": "9f3e1def8f9a7f09",
   "lastOpenFiles": [
+    "Home.md",
+    "Theme.md",
+    "Ace Table Manager.md",
+    "images/AceTableExampleMarked.png",
     "Add Ace Table to your project.md",
     "Column Definitions.md",
-    "Home.md",
-    "Data.md",
     "Constants.md",
+    "Data.md",
     "_Sidebar.md",
-    "Ace Table Manager.md",
     "AceTableConstants.ColumnType.md",
     "images/DemoSceneTree.png",
     "images/AceTablePlugin.gif",
