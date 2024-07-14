@@ -1,6 +1,34 @@
 # Table Of Contents
-- [[Add Ace Table to your project]]
-- [[Ace Table Manager]]
-- [[Column Definitions]]
-- [[Constants]]
-- [[Data]]
+- Table Configuration
+	- [[Add Ace Table to your project]]
+	- [[Ace Table Manager]]
+		- [createTable](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Ace-Table-Manager#createtable)
+			- [Inputs](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Ace-Table-Manager#inputs)
+		- [setTableData](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Ace-Table-Manager#settabledata)
+			- [Inputs](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Ace-Table-Manager#inputs-1)
+		- [Example](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Ace-Table-Manager#example)
+	- [[Column Definitions]]
+		- [columnId](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Column-Definitions#columnid)
+		- [columnName](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Column-Definitions#columnname)
+		- [columnType](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Column-Definitions#columntype)
+		- [columnSort](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Column-Definitions#columnsort)
+		- [columnSortButtons](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Column-Definitions#columnsortbuttons)
+		- [columnImage](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Column-Definitions#columnimage)
+		- [columnCallable](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Column-Definitions#columncallable)
+		- [columnAlign](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Column-Definitions#columnalign)
+		- [columnNode](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Column-Definitions#columnnode)
+	- [[Constants]]
+		- Enums
+			- [ColumnType](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Constants#columntype)
+			- [ColumnSort](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Constants#columnsort)
+			- [Align](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Constants#align)
+	- [[Data]]
+		- [ColumnDef](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Data#columndef)
+		- [Data](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Data#data)
+- Table Theme
+	- [[Theme]]
+		- [Header Theme](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Theme#header-theme)
+		- [Header Cell Theme](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Theme#header-cell-theme)
+		- [Row Theme](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Theme#row-theme)
+		- [Row Theme Cell](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Theme#row-cell-theme)
+		- [Cell Separation](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin/wiki/Theme#cell-separation)

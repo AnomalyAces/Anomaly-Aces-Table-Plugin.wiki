@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Theme.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
@@ -39,7 +39,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "Theme.md",
+                    "file": "_Sidebar.md",
                     "mode": "preview",
                     "source": false
                   }
@@ -59,7 +59,7 @@
                 "state": {
                   "type": "localgraph",
                   "state": {
-                    "file": "Theme.md",
+                    "file": "_Sidebar.md",
                     "options": {
                       "collapse-filter": true,
                       "search": "",
@@ -157,7 +157,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Theme.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -174,7 +174,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Theme.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -197,7 +197,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Theme.md"
+                "file": "_Sidebar.md"
               }
             }
           }
@@ -218,9 +218,10 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "de1e6cf43c491c35",
+  "active": "9f3e1def8f9a7f09",
   "lastOpenFiles": [
     "Home.md",
+    "Header Theme.md",
     "Theme.md",
     "images/AceTableProperties.png",
     "Data.md",
