@@ -1,8 +1,5 @@
 When theming there are 5 main components to the Ace Table. You will edit these properties in the Table Properties section of the plugin.
 
-[[/images/AceTableExampleMarked.png]]
-
-
 Please see the properties below. And yes, I am aware that my little table will not win design awards
 
 [[/images/AceTableProperties.png]]
@@ -13,6 +10,10 @@ Please see the properties below. And yes, I am aware that my little table will n
 - [Row Cell Theme](#Row%20Cell%20Theme)
 - [Cell Separation](#Cell%20Separation)
 
+
+Please see the example of the Ace Table below marked by sections
+
+[[/images/AceTableExampleMarked.png]]
 ## Header Theme
 
 Marked by the green highlight in the above image. This controls the styling of the container of the header cells. In this theme, you need to will need to define a theme with the following nodes
