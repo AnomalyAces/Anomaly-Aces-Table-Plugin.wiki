@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Theme.md",
                 "mode": "source",
                 "source": false
               }
@@ -39,7 +39,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "Home.md",
+                    "file": "Theme.md",
                     "mode": "preview",
                     "source": false
                   }
@@ -59,7 +59,7 @@
                 "state": {
                   "type": "localgraph",
                   "state": {
-                    "file": "Home.md",
+                    "file": "Theme.md",
                     "options": {
                       "collapse-filter": true,
                       "search": "",
@@ -157,7 +157,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "Theme.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -174,7 +174,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "Theme.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -197,7 +197,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "Theme.md"
               }
             }
           }
@@ -220,9 +220,9 @@
   },
   "active": "de1e6cf43c491c35",
   "lastOpenFiles": [
+    "Home.md",
     "Theme.md",
     "images/AceTableProperties.png",
-    "Home.md",
     "Data.md",
     "Column Definitions.md",
     "Add Ace Table to your project.md",
