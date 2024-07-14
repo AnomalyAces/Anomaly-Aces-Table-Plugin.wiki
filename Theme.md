@@ -1,6 +1,6 @@
 When theming there are 4 main components to the Ace Table
 
-![](AceTableExampleMarked.png)
+[[/images/AceTableExampleMarked.png]]
 
 - [Header Theme](#Header%20Theme)
 - [Header Cell Theme](#Header%20Cell%20Theme)
