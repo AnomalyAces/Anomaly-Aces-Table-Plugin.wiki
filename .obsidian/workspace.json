@@ -6,7 +6,7 @@
       {
         "id": "9e7620b571f77047",
         "type": "tabs",
-        "dimension": 45.74873096446701,
+        "dimension": 45.748730964467,
         "children": [
           {
             "id": "9f3e1def8f9a7f09",
@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Add Ace Table to your project.md",
                 "mode": "source",
                 "source": false
               }
@@ -26,7 +26,7 @@
       {
         "id": "92898c6038b325fa",
         "type": "split",
-        "dimension": 54.25126903553299,
+        "dimension": 54.251269035533,
         "children": [
           {
             "id": "60571caa3f1b68fe",
@@ -39,7 +39,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "_Sidebar.md",
+                    "file": "Add Ace Table to your project.md",
                     "mode": "preview",
                     "source": false
                   }
@@ -59,7 +59,7 @@
                 "state": {
                   "type": "localgraph",
                   "state": {
-                    "file": "_Sidebar.md",
+                    "file": "Add Ace Table to your project.md",
                     "options": {
                       "collapse-filter": true,
                       "search": "",
@@ -157,7 +157,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Add Ace Table to your project.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -174,7 +174,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Add Ace Table to your project.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -197,7 +197,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "Add Ace Table to your project.md"
               }
             }
           }
@@ -220,6 +220,7 @@
   },
   "active": "9f3e1def8f9a7f09",
   "lastOpenFiles": [
+    "_Sidebar.md",
     "Home.md",
     "Header Theme.md",
     "Theme.md",
@@ -230,7 +231,6 @@
     "Ace Table Manager.md",
     "images/AceTableExampleMarked.png",
     "Constants.md",
-    "_Sidebar.md",
     "AceTableConstants.ColumnType.md",
     "images/DemoSceneTree.png",
     "images/AceTablePlugin.gif",
